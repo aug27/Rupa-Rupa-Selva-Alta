@@ -1,0 +1,193 @@
+.html, body{
+    justify-content: center;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    background-color: white;
+}
+
+.contenedor_1{
+    width: 40%;
+    max-width: 400px;
+    height: 15%;
+    position: absolute;
+    top: 5%;
+    border-radius: 10px;
+    left: 3%;
+    font-family: "Arial Black";
+    text-align: left;
+    font-size: 26px;
+}
+.contenedor_2{
+    width: 40%;
+    height: 25%;
+    background-color: lightgreen;
+    border-radius: 10px;
+    position: absolute;
+    top: 5%;
+    right: 5%;
+}
+.contenedor_concepto{
+    width: 50%;
+    height: 25%;
+    position: absolute;
+    top: -5%;
+    right: 47%;
+}
+.contenedor_concepto p{
+    font-size: 14px;
+    text-align: justify;
+    font-family: 'Google Sans' ;
+}
+.arbol_concepto{
+    width: 10%;
+    height: 20%;
+    position: absolute;
+    top: 5%;
+    right: 10%;
+}
+.orquidea{
+    width: 15%;
+    height: 20%;
+    position: absolute;
+    top: 35%;
+    left: 7%;
+}
+.orquidea h1{
+    font-size: 18px;
+    position: absolute;
+    top: 99%;
+    left: 25%;
+    font-family: 'Montserrat';
+}
+.orquidea p{
+    width: 125%;
+    height: 75%;
+    position: absolute;
+    text-align: justify;
+    top: 150%;
+    left: -10%;
+    font-size: 13px;
+    font-family: 'Google Sans';
+}
+.contenedor_3{
+    width: 20%;
+    height: 30%;
+    background-color: lightgreen;
+    border-radius: 10px;
+    position: absolute;
+    top:35%;
+    left: 5%;
+}
+.contenedor_fauna_flora{
+    font-size: 14px;
+    position: absolute;
+    top: 10%;
+}
+.contenedor_que_es{
+    font-family: Arial, black;
+}
+.contenedor_4{
+    width: 20%;
+    height: 30%;
+    background-color: lightsalmon;
+    border-radius: 10px;
+    position: absolute;
+    top:35%;
+    left: 30%;
+}
+.caucho{
+    width: 12%;
+    height: 22%;
+    border-radius: 10px;
+    position: absolute;
+    top: 36%;
+    left: 34%;
+}
+.caucho h1{
+    font-size: 18px;
+    position: absolute;
+    top: 92%;
+    left: 25%;
+    font-family: 'Montserrat';
+}
+.caucho p{
+    width: 155%;
+    height: 90%;
+    position: absolute;
+    text-align: justify;
+    top: 130%;
+    left: -30%;
+    font-size: 13px;
+    font-family: 'Google Sans';
+}
+.contenedor_5{
+    width: 20%;
+    height: 30%;
+    background-color: lightblue;
+    border-radius: 10px;
+    position: absolute;
+    top:35%;
+    left: 55%;
+}
+.cacao{
+    width: 14%;
+    height: 20%;
+    border-radius: 10px;
+    position: absolute;
+    top: 36%;
+    left: 58.5%;
+}
+.cacao h1{
+    font-size: 18px;
+    position: absolute;
+    top: 92%;
+    left: 30%;
+    font-family: 'Montserrat';
+}
+.cacao p{
+    width: 145%;
+    height: 90%;
+    position: absolute;
+    text-align: justify;
+    top: 140%;
+    left: -25%;
+    font-size: 13px;
+    font-family: 'Google Sans';
+}
+.sangre_de_grado{
+    width: 12%;
+    height: 22%;
+    border-radius: 10px;
+    position: absolute;
+    top: 36%;
+    left: 83%;
+    z-index: 1;
+}
+.contenedor_6{
+    width: 20%;
+    height: 30%;
+    background-color: lightblue;
+    border-radius: 10px;
+    position: absolute;
+    top:35%;
+    left: 79%;
+}
+.sangre_de_grado h1{
+    width: 150%;
+    font-size: 18px;
+    position: absolute;
+    top: 95%;
+    left: -25%;
+    font-family: 'Montserrat';
+}
+.sangre_de_grado p {
+    width: 145%;
+    height: 90%;
+    position: absolute;
+    text-align: justify;
+    top: 130%;
+    left: -25%;
+    font-size: 13px;
+    font-family: 'Google Sans';
+}
